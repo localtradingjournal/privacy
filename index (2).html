@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Local Trading Journal</title>
+<meta name="description" content="Privacy policy for Local Trading Journal, a trading journal for Mac.">
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --text:#1d1d1f; --soft:#5f5f65; --line:#dcdce0; --box:#f5f5f7; --link:#0a66c2; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1c1c1e; --text:#f2f2f4; --soft:#aeaeb4; --line:#3a3a3e; --box:#28282b; --link:#6cb4ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 20px 72px; }
+  h1 { font-size:32px; line-height:1.2; margin:0 0 6px; }
+  h2 { font-size:21px; line-height:1.3; margin:40px 0 10px; }
+  p, ul { margin:0 0 14px; }
+  ul { padding-left:22px; }
+  li { margin-bottom:7px; }
+  a { color:var(--link); }
+  .date { color:var(--soft); margin-bottom:28px; }
+  .short { background:var(--box); border-radius:12px; padding:18px 20px 6px; }
+  .wide { overflow-x:auto; margin:0 0 14px; }
+  table { border-collapse:collapse; width:100%; min-width:600px; font-size:15px; line-height:1.45; }
+  th, td { text-align:left; vertical-align:top; padding:10px 14px 10px 0; border-bottom:1px solid var(--line); }
+  th { color:var(--soft); font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="date">Local Trading Journal for Mac<br>Effective date: 23 December 2026</p>
+
+<div class="short">
+<p><strong>The short version.</strong> Your journal is stored on your Mac. There is no account to create, and the developer runs no servers, so your journal is never sent to us. The app contains no analytics, tracking or advertising.</p>
+<p>A few features use the internet. The optional AI features send a summary of your trades to Anthropic, using your own key. Trade charts and market data are downloaded from public services. This page names every one of them and says what it receives.</p>
+</div>
+
+<h2>What is stored on your Mac</h2>
+<p>Everything you add to the app is saved in files on your Mac: trades, accounts, notes, diary entries, screenshots, documents, voice notes, settings and chats with the AI. We cannot see, copy or recover any of it.</p>
+<ul>
+<li><strong>Imports.</strong> Broker files you import are read on your Mac. If you ask the app to watch a folder for new exports, it only looks in the folder you choose.</li>
+<li><strong>Voice notes.</strong> The microphone is used only while you record a voice note. macOS asks for your permission first. Recordings stay on your Mac.</li>
+<li><strong>PIN lock.</strong> Your PIN is stored only in scrambled form (a salted hash), so it cannot be read or recovered. The PIN locks the app; it does not encrypt your files.</li>
+<li><strong>Backups.</strong> Backups are files saved in the folder you choose. If that folder syncs with a service such as iCloud Drive, that service receives a copy under its own privacy policy.</li>
+<li><strong>Keys.</strong> Your Anthropic key is encrypted using the Mac Keychain and is not included in backups. Your Twelve Data key, if you add one, is saved with your journal and is included in backups.</li>
+</ul>
+
+<h2>Optional AI features (Anthropic)</h2>
+<p>The AI features are off until you add your own Anthropic API key in Settings → AI Coach. They are provided by Anthropic, the company behind Claude. Before anything is sent for the first time, the app shows you what will be sent and asks for your permission. If you allow it, data goes directly from your Mac to Anthropic in two cases:</p>
+<ul>
+<li><strong>When you send a message to the AI Coach.</strong> The app sends your message and the earlier messages in that chat, together with totals and win rates by session, day, instrument, setup, grade and mistake. It also sends your last 10 trades (date, instrument, side, result, profit or loss, session and setup), and the account name if you chose one account.</li>
+<li><strong>After you import trades, but only if you turn on Proactive Pattern Detection.</strong> The app sends totals by session, day and strategy, and your trades from the last 7 days (date, session, instrument, strategy, result and profit or loss).</li>
+</ul>
+<p>Your notes, screenshots, voice notes, account balances and broker files are not sent, unless you type something from them into a message yourself.</p>
+<p>The data is used only to write the reply you see in the app. We receive neither the data nor the reply. Anthropic gives this data the same or equal protection as described in this policy, under its <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a> and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>. Anthropic states that it does not use data sent through its API to train its models by default, and that it normally deletes it within 30 days, with some exceptions such as legal duties and misuse.</p>
+<p><strong>To withdraw your permission,</strong> turn off “Allow sending to Anthropic” in Settings → AI Coach, or delete your key there. Nothing more is sent to Anthropic after that.</p>
+<p>Older versions of the app do not ask this question. In those versions, the check after imports is on once you add a key, until you turn it off in Settings. We recommend updating the app.</p>
+
+<h2>Trade charts and market data</h2>
+<p>The app downloads public prices and market data from the services below. They never receive your notes, trade size, profit or loss, or account details. As with any website, each service can see your IP address and basic technical details of the request.</p>
+<div class="wide"><table>
+<thead><tr><th>Service</th><th>Used for</th><th>What is sent</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Binance, Coinbase</td><td>Trade charts for crypto</td><td>The symbol and the time around the trade</td><td>When charts for your trades are loaded</td></tr>
+<tr><td>Twelve Data</td><td>Trade charts for forex, CFDs and stocks</td><td>The symbol, the time around the trade and your own Twelve Data key</td><td>Only if you add a key</td></tr>
+<tr><td>Forex Factory (Fair Economy)</td><td>Economic calendar</td><td>Nothing about you or your trades</td><td>When the calendar is shown</td></tr>
+<tr><td>Alternative.me, CNN</td><td>Fear &amp; Greed indexes</td><td>Nothing about you or your trades</td><td>When the app starts, and once a day</td></tr>
+<tr><td>Federal Reserve Bank of St. Louis (FRED), CFTC</td><td>Economic data and futures positioning reports</td><td>Nothing about you or your trades</td><td>Once a day</td></tr>
+</tbody></table></div>
+<p>You can turn off trade charts in Settings → Charts, and the daily FRED and CFTC download with the “Download free data daily” switch on the Market Data page. Without an internet connection the rest of the journal keeps working.</p>
+
+<h2>Purchases</h2>
+<p>Subscriptions are handled by Apple. We never see your name, Apple Account or payment details. Apple gives us summary figures, such as the number of downloads and subscriptions, and may share crash and usage reports if you agreed to that in your Mac’s settings. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+
+<h2>When you contact us</h2>
+<p>If you write to us, we receive your email address and whatever you include. We use it only to answer you and to fix the problem you describe, and we delete it when it is no longer needed or when you ask. Please remove private details from screenshots before you send them.</p>
+
+<h2>Keeping and deleting your data</h2>
+<p>Your journal stays on your Mac for as long as you keep it. Because we hold no copy, you are in control of deleting it:</p>
+<ul>
+<li><strong>Single items:</strong> delete any trade, note, screenshot or voice note in the app.</li>
+<li><strong>Everything:</strong> use “Erase all data” in Settings. The app saves a safety backup first.</li>
+<li><strong>Backups:</strong> these are ordinary files. Delete them in Finder; erasing the journal does not remove them.</li>
+<li><strong>Keys:</strong> remove them in Settings → AI Coach and Settings → Charts.</li>
+</ul>
+<p>Moving the app to the Trash may leave its files on your Mac, so erase your data in the app first if you want it gone.</p>
+<p>You can also ask us to show or delete any emails you have sent us. For data held by Anthropic or another service named here, contact that service, because we have no access to it.</p>
+
+<h2>Selling and sharing</h2>
+<p>We do not sell your data or use it for advertising. The only transfers are the ones described on this page, and they go directly from your Mac to the service named.</p>
+
+<h2>Children</h2>
+<p>The app is made for adults who trade. It is not directed at children, and we do not knowingly collect any information from them.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app starts to handle data differently, we will update this page and the effective date at the top.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="mailto:localtradingjournal@pm.me">localtradingjournal@pm.me</a></p>
+</main>
+</body>
+</html>
