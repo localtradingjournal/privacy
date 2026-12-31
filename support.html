@@ -25,6 +25,13 @@
   table { border-collapse:collapse; width:100%; min-width:600px; font-size:15px; line-height:1.45; }
   th, td { text-align:left; vertical-align:top; padding:10px 14px 10px 0; border-bottom:1px solid var(--line); }
   th { color:var(--soft); font-weight:600; }
+  nav { margin:28px 0 0; }
+  nav h2 { font-size:17px; margin:0 0 8px; }
+  nav ul { list-style:none; padding:0; margin:0; columns:2; column-gap:28px; }
+  nav li { break-inside:avoid; margin:0; }
+  nav a { display:block; padding:4px 0; }
+  h2[id] { scroll-margin-top:20px; }
+  @media (max-width:560px) { nav ul { columns:1; } }
 </style>
 </head>
 <body>
@@ -37,35 +44,51 @@
 <p>In the app, choose Help → Report a Problem (from version 6.2). It writes the email for you, and you can check everything before you send it. Or tell us what you did, what happened, and which version you use (Local Trading Journal → About Local Trading Journal). A screenshot helps. Please hide anything private first.</p>
 </div>
 
-<h2>My import doesn’t work</h2>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#import">My import doesn’t work</a></li>
+<li><a href="#demo">I want to try the app before adding my own trades</a></li>
+<li><a href="#offline">Does it work without the internet?</a></li>
+<li><a href="#language">Can I change the language?</a></li>
+<li><a href="#backup">How do I back up or move my journal?</a></li>
+<li><a href="#delete">How do I delete everything and start again?</a></li>
+<li><a href="#chart">A trade has no chart</a></li>
+<li><a href="#pin">I forgot my PIN</a></li>
+<li><a href="#price">Is it free?</a></li>
+<li><a href="#privacy">Privacy</a></li>
+</ul>
+</nav>
+
+<h2 id="import">My import doesn’t work</h2>
 <p>First try Import → Custom CSV, where you can match the columns of your file yourself. CSV and Excel (.xlsx) files open directly; a Numbers file first needs File → Export To → CSV. If that doesn’t help, press the report button in the import window. It adds an anonymised sample of your file.</p>
 
-<h2>I want to try the app before adding my own trades</h2>
+<h2 id="demo">I want to try the app before adding my own trades</h2>
 <p>Turn on Settings → General → Demo Mode. It shows a sample journal. Your own data stays hidden and unchanged until you turn it off.</p>
 
-<h2>Does it work without the internet?</h2>
+<h2 id="offline">Does it work without the internet?</h2>
 <p>Yes. Your trades, notes and statistics are on your Mac, so you can open and edit them offline. Only trade charts, market data and the optional AI features need a connection.</p>
 
-<h2>Can I change the language?</h2>
+<h2 id="language">Can I change the language?</h2>
 <p>Yes, in Settings → Language. The app is available in English, Portuguese, Russian, Spanish, French, German, Italian and Polish.</p>
 
-<h2>How do I back up or move my journal?</h2>
+<h2 id="backup">How do I back up or move my journal?</h2>
 <p>Open Settings → Data &amp; Backup and choose a folder for backups. The app then saves a full backup every 6 hours. To move to another Mac, copy the backup file there and restore it on the same page.</p>
 
-<h2>How do I delete everything and start again?</h2>
+<h2 id="delete">How do I delete everything and start again?</h2>
 <p>Open Settings → Data &amp; Backup and press “Erase all data”. The app asks you to confirm three times and saves a safety backup first. If you want to remove the app too, erase your data before you move the app to the Trash.</p>
 
-<h2>A trade has no chart</h2>
+<h2 id="chart">A trade has no chart</h2>
 <p>Charts use prices from Tiingo, with your own token. Make an account at tiingo.com, copy your token there and paste it in Settings → Charts. This works for crypto, forex, metals, US stocks and the US index CFDs US100, US500 and US30. There is no free price source for futures, options and other indices, so those trades show your screenshots.</p>
 <p>Tiingo’s free plan allows 50 requests an hour. If a chart says they are used up, try again later.</p>
 
-<h2>I forgot my PIN</h2>
+<h2 id="pin">I forgot my PIN</h2>
 <p>A PIN can’t be recovered, not even by us. On the lock screen you can erase the journal and start fresh. Before you do that, write to us, and we’ll help you find out if you can get your trades back from a backup.</p>
 
-<h2>Is it free?</h2>
+<h2 id="price">Is it free?</h2>
 <p>Every feature is free until July 1, 2027. After that date you need a subscription, which Apple handles. You can manage or cancel it in your App Store account.</p>
 
-<h2>Privacy</h2>
+<h2 id="privacy">Privacy</h2>
 <p>Your journal is stored on your Mac. Read the <a href="./">privacy policy</a> to see what online features send and how to turn them off.</p>
 <p>Go straight to: <a href="./#ai">AI features</a>, <a href="./#charts">charts and market data</a>, <a href="./#deleting">deleting your data</a>.</p>
 </main>
